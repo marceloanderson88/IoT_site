@@ -102,7 +102,7 @@ export default function Hero() {
             {/* CTAs */}
             <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a href={siteConfig.checkoutUrl} className="btn-primary">
-                Quero me matricular
+                Comprar o curso
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"

@@ -72,7 +72,7 @@ export default function FAQ() {
               Comece sua jornada na eletrônica prática
             </h3>
             <a href={siteConfig.checkoutUrl} className="btn-primary mt-6">
-              Garantir minha vaga
+              Comprar o curso
             </a>
           </div>
         </div>

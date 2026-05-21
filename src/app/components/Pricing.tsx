@@ -30,7 +30,7 @@ export default function Pricing() {
 
       <div className="container-custom">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="eyebrow">garanta sua vaga</span>
+          <span className="eyebrow">adquira o curso</span>
           <h2 className="mt-5 font-display text-3xl font-semibold leading-tight text-white sm:text-4xl lg:text-5xl">
             Comece hoje sua jornada na eletrônica prática
           </h2>
@@ -81,7 +81,7 @@ export default function Pricing() {
               <div className="mt-8 grid gap-8 lg:grid-cols-2">
                 <div>
                   <h4 className="font-mono text-[11px] uppercase tracking-widest text-electric-400">
-                    incluso na matrícula
+                    incluso no curso
                   </h4>
                   <ul className="mt-4 space-y-2.5">
                     {includes.map((it) => (
@@ -107,7 +107,7 @@ export default function Pricing() {
                 </div>
                 <div>
                   <h4 className="font-mono text-[11px] uppercase tracking-widest text-amber-accent">
-                    bônus de matrícula
+                    bônus do curso
                   </h4>
                   <ul className="mt-4 space-y-2.5">
                     {bonuses.map((b) => (

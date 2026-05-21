@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-5">
             <div className="flex items-center gap-3">
-              <span className="grid h-10 w-10 place-items-center rounded-lg bg-gradient-to-br from-electric-500 to-electric-700">
+              <span className="grid h-10 w-10 place-items-center rounded-full bg-gradient-to-br from-electric-500 to-electric-700">
                 <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5 text-white" aria-hidden="true">
                   <path
                     d="M4 12h3l2-6 4 12 2-6h5"

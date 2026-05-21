@@ -16,8 +16,8 @@ export default function Curriculum() {
             Uma trilha completa para começar com segurança
           </h2>
           <p className="mt-5 text-lg text-slate-300">
-            Sete módulos organizados, do conceito de tensão e corrente até o seu primeiro
-            projeto IoT autoral.
+            Oito módulos organizados, do conceito de tensão e corrente até projetos IoT
+            e eletrônica para crianças.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export default function Curriculum() {
                     className="flex w-full items-center gap-5 px-5 py-5 text-left sm:px-7"
                   >
                     <span
-                      className={`grid h-12 w-12 flex-shrink-0 place-items-center rounded-xl font-mono text-sm font-semibold transition-colors ${
+                      className={`grid h-12 w-12 flex-shrink-0 place-items-center rounded-full font-mono text-sm font-semibold transition-colors ${
                         isOpen
                           ? "bg-electric-500 text-white"
                           : "bg-white/5 text-electric-400 ring-1 ring-white/10"
@@ -142,7 +142,7 @@ export default function Curriculum() {
               Pronto para começar a montar seus próprios projetos?
             </p>
             <a href={siteConfig.checkoutUrl} className="btn-primary mt-5">
-              Quero me matricular
+              Comprar o curso
               <svg viewBox="0 0 24 24" fill="none" className="h-4 w-4" aria-hidden="true">
                 <path
                   d="M5 12h14m-6-6 6 6-6 6"

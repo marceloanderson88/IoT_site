@@ -34,7 +34,7 @@ export default function Header() {
       <div className="container-custom flex h-16 items-center justify-between md:h-20">
         {/* Logo */}
         <a href="#" className="group flex items-center gap-3">
-          <span className="relative grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-electric-500 to-electric-700 shadow-[0_0_20px_rgba(37,99,235,0.4)]">
+          <span className="relative grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-electric-500 to-electric-700 shadow-[0_0_20px_rgba(37,99,235,0.4)]">
             <svg
               viewBox="0 0 24 24"
               fill="none"
@@ -78,7 +78,7 @@ export default function Header() {
 
         {/* Desktop CTA */}
         <a href={siteConfig.checkoutUrl} className="btn-primary hidden lg:inline-flex">
-          Matricule-se agora
+          Comprar o curso
           <svg
             viewBox="0 0 24 24"
             fill="none"
@@ -146,7 +146,7 @@ export default function Header() {
                     onClick={() => setOpen(false)}
                     className="btn-primary w-full"
                   >
-                    Matricule-se agora
+                    Comprar o curso
                   </a>
                 </li>
               </ul>

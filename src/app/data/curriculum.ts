@@ -150,4 +150,27 @@ export const curriculum: Module[] = [
       "Miniestação ambiental conectada",
     ],
   },
+  {
+    id: 8,
+    title: "Eletrônica para Crianças",
+    summary:
+      "Projetos lúdicos e seguros para introduzir crianças ao mundo da eletrônica: componentes coloridos, kits educativos e circuitos simples com diversão garantida.",
+    topics: [
+      "Por que ensinar eletrônica para crianças",
+      "Componentes seguros e adequados por faixa etária",
+      "Kits educativos recomendados",
+      "Circuito com LEDs coloridos",
+      "Projetos com buzzer e sons",
+      "Montagem de semáforo simples",
+      "Introdução ao Scratch com hardware",
+      "Robótica básica com peças simples",
+      "Dicas para pais e educadores",
+    ],
+    deliverables: [
+      "Guia de projetos para crianças em PDF",
+      "Lista de kits educativos recomendados",
+      "Videoaulas com linguagem acessível",
+      "Projetos passo a passo com supervisão adulta",
+    ],
+  },
 ];
